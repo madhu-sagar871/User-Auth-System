@@ -1,0 +1,33 @@
+.container3 {
+  background-color: rgb(57, 58, 63);
+  height: 500px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.container3 .code-box {
+  width: 400px;
+  height: 100px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.container3 .code-box .code {
+  height: 70px;
+  width: 70px;
+  margin-top: 15px;
+  box-shadow: 0 2px 8px rgba(91, 180, 227, 0.15);
+}
+.container3 .footer {
+  height: 100px;
+  width: 400px;
+  margin-top: 50px;
+}
+.container3 .verify-button {
+  height: 40px;
+  width: 300px;
+  background-color: rgb(91, 180, 227);
+  box-shadow: 0 2px 8px rgba(91, 180, 227, 0.15);
+}
