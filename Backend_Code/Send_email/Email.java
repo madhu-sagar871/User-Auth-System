@@ -24,12 +24,12 @@ public class Email {
         Properties properties = new Properties();
 
         properties.put("mail.smtp.auth", "true");
-        properties.put("mail.smtp.starttls.enable", "true");
         properties.put("mail.smtp.host", "smtp.gmail.com");
-        properties.put("mail.smtp.port", "587");
-
-        String username = "javaMailer64@gmail.com";
-        String password = "tbrvnpqqfucfjivx";
+        properties.put("mail.smtp.port", "465");
+        properties.put("mail.smtp.socketFactory.port", "465");
+        properties.put("mail.smtp.socketFactory.class", "javax.net.ssl.SSLSocketFactory");
+        String username = "pjava676@gmail.com";
+        String password = "pcpkwsblxlwnlnkg";
 
         Session session = Session.getInstance(properties, new Authenticator() {
             @Override

@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\ACER\\Downloads\\jakarta.activation-api-2.1.3.jar",
+        "c:\\Users\\ACER\\Downloads\\jakarta.mail-2.0.2.jar"
+    ]
+}

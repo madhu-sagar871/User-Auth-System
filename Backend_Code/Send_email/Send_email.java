@@ -6,8 +6,8 @@ public class Send_email {
 
         Email email = new Email();
 
-        String to = "madhusagar34@gmail.com";
-        String from = "javaMailer64@gmail.com";
+        String to = "madhusagar354@gmail.com";
+        String from = "pjava676@gmail.com";
         String subject = "MY FIRST MAIL USING JAVA";
         String text = "Hello guys";
 
