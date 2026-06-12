@@ -1,33 +1,37 @@
 import React from 'react'
 import './App.css';
 import {useState} from 'react'
+import { FaEye,FaEyeSlash } from "react-icons/fa";
 import { Link } from 'react-router-dom'; 
 
 
 
+
 const Login = () => {
-    const [login,setLogin] = useState(false);
+    
     const[password,setPassword] = useState(false);
-    const [userName,setUserName] = useState();
+    const [loginEmail,setLoginEmail] = useState();
     const [getPassword,setGetPassword] = useState();
+    const [showPassword , setShowPassword] = useState(false)
+
+   
     
   return (
     <>
     
     <div className='input'>
-        <input type = "text" placeholder= 'enter your name' onChange = {(e) => setUserName(e.target.value)} />
-        <input type = "password" placeholder= 'enter your password' onChange = {(e) =>  setGetPassword(e.target.value)}/>  
+        <input type = "email" placeholder= 'enter your email' value= {loginEmail} onChange = {(e) => setLoginEmail(e.target.value)} required/>
+        <input type = {showPassword ? "type" : "password"} placeholder= 'enter your password' value = {getPassword} onChange = {(e) =>  setGetPassword(e.target.value)} required/>
+           <span onClick={() => setShowPassword(!showPassword)}> {showPassword ? <FaEye/> : <FaEyeSlash />} </span>
+          
      </div>
      <div className='forgetpassword'>
-      <input onClick = {()=>setPassword(!password)} className='checkbox' type = "checkbox" />
+      <input onClick = {()=>setPassword(!password)} className='checkbox' type = "checkbox" required/>
       {password?
       <Link to="/ForgetPassword" className='forgetpasswordeffect'>forgot password?</Link>  : <span>forgot password?</span>}
      </div>
-     <button  onClick = {()=>setLogin(!login)} className='loginButton'>Login</button>
-    <h1> {userName}</h1>
-    <h1>{getPassword}</h1>
-
-     
+     <button  className='loginButton'>Login</button>
+   
      </>
   )
 }

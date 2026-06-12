@@ -15,7 +15,7 @@ const Loginsignuppage = () => {
           <button className='button1' onClick={() => setPagechange(true)}>login</button>
           <button className="button2" onClick={() => setPagechange(false)}>Signup</button>
         </div>
-        <div classname="page">
+        <div className="page">
 
           {pagechange ? <Login /> : <Signup />}
         </div>
