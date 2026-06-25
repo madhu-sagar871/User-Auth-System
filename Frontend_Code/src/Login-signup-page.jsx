@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import "./App.css";
+import "./Login-signup-page.css";
 import Login from './Login';
 import Signup from './Signup';
 
