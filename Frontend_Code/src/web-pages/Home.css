@@ -1,0 +1,11 @@
+#root{
+   width: 100%;
+}
+#body{
+      overflow-y: scroll;
+}
+.home_container{
+    width:100%;
+    display:flex;
+    flex-direction: column;
+}

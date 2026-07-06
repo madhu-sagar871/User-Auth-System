@@ -1,0 +1,12 @@
+.feature_section{
+
+    height:80vh;
+    width:100%;
+    background: linear-gradient(
+    to right,
+    rgb(230, 245, 252),
+    rgb(245, 250, 255)
+);
+margin-top:100px;
+border-radius: 20px;
+}
