@@ -19,35 +19,45 @@ body{
     position: fixed;
     top: 0;
     left: 0;
-    
-
-
-    padding-left: 20px;
+     padding-left: 20px;
 }
 .notes_image{
     height:130px;
     width:130px;
-     margin-left: -1000px;
-     margin-top:-27px
+     margin-top:-15px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
 }
 .navbar .tab{
+    margin-top:25px;
     background-color: rgb(91, 180, 227);
     height:100px;
-    width:500px;
-    margin-left:40%;
-    margin-top:25px;
+    width:1500px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    list-style: none;
     
 }
 
 .tab ul{
+    margin-top:25px;
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content:space-around;
     list-style: none;
     
 }
+.NoteSphere h2{
+    margin-right:20px ;
+    color: rgb(22, 22, 67);
+    font-size: 50px;
+    font-family: 'Orbitron', sans-serif;
+     text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+
+}
 .tab ul li{
-margin-top:25px;
+margin-left:50px;
+
 }
 .tab ul li a{
 color: rgb(22, 22, 67);
