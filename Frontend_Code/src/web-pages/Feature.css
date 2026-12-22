@@ -1,12 +1,112 @@
-.feature_section{
+/* =========================
+   Feature Section
+========================= */
 
-    height:80vh;
-    width:100%;
-    background: linear-gradient(
-    to right,
-    rgb(230, 245, 252),
-    rgb(245, 250, 255)
-);
-margin-top:100px;
-border-radius: 20px;
+.feature_section {
+    width: 100%;
+    min-height: 60vh;
+    background: linear-gradient(135deg, #edf6ff, #dfefff);
+    border-radius: 20px;
+  margin-top: 60px;
+    padding: 80px 60px;
+    box-sizing: border-box;
 }
+
+/* =========================
+   Heading
+========================= */
+
+.feature_heading {
+    text-align: center;
+    margin-top: -150px;
+}
+
+.feature_heading p {
+    color: #0077ff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.feature_heading h1 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.feature_heading span {
+    display: inline-block;
+    max-width: 650px;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* =========================
+   Cards Container
+========================= */
+
+.feature_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* =========================
+   Feature Card
+========================= */
+
+.feature_card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 35px 30px;
+    text-align: center;
+    transition: all 0.35s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    cursor: pointer;
+}
+
+.feature_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(0,119,255,0.18);
+}
+
+/* =========================
+   Icon
+========================= */
+
+.icon {
+    width: 30px;
+    height: 30px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2196f3, #64b5f6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+    box-shadow: 0 10px 20px rgba(33,150,243,0.3);
+}
+
+/* =========================
+   Card Content
+========================= */
+
+.feature_card h2 {
+    color: #222;
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.feature_card p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+
